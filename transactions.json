@@ -1,0 +1,85 @@
+{
+    "transactions": [
+        {
+            "transaction_id": "TXN_20251206024920_0",
+            "customer_name": "D",
+            "astrologer_name": "Dinesh Bohara",
+            "amount": 0,
+            "payment_method": "wallet",
+            "country": "others",
+            "payment_provider": "card",
+            "status": "completed",
+            "call_duration": 1,
+            "timestamp": "2025-12-06T02:49:20.296849",
+            "description": "Call with Dinesh Bohara"
+        },
+        {
+            "transaction_id": "TXN_20251207213708_1",
+            "customer_name": "D",
+            "astrologer_name": "Dinesh Bohara",
+            "amount": 0,
+            "payment_method": "wallet",
+            "country": "others",
+            "payment_provider": "card",
+            "status": "completed",
+            "call_duration": 1,
+            "timestamp": "2025-12-07T21:37:08.836387",
+            "description": "Call with Dinesh Bohara"
+        },
+        {
+            "transaction_id": "TXN_20251207225141_2",
+            "customer_name": "D",
+            "astrologer_name": "Dinesh Bohara",
+            "amount": 0,
+            "payment_method": "wallet",
+            "country": "others",
+            "payment_provider": "card",
+            "status": "completed",
+            "call_duration": 1,
+            "timestamp": "2025-12-07T22:51:41.684476",
+            "description": "Call with Dinesh Bohara"
+        },
+        {
+            "transaction_id": "TXN_20251207225921_3",
+            "customer_name": "D",
+            "astrologer_name": "Dinesh Bohara",
+            "amount": 0,
+            "payment_method": "wallet",
+            "country": "others",
+            "payment_provider": "card",
+            "status": "completed",
+            "call_duration": 1,
+            "timestamp": "2025-12-07T22:59:21.484743",
+            "description": "Call with Dinesh Bohara"
+        },
+        {
+            "transaction_id": "TXN_20251207231815_4",
+            "customer_name": "D",
+            "astrologer_name": "Dinesh Bohara",
+            "amount": 0,
+            "payment_method": "wallet",
+            "country": "others",
+            "payment_provider": "card",
+            "status": "completed",
+            "call_duration": 1,
+            "timestamp": "2025-12-07T23:18:15.632929",
+            "description": "Call with Dinesh Bohara"
+        },
+        {
+            "transaction_id": "TXN_20251209185936_5",
+            "customer_name": "D",
+            "astrologer_name": "Dinesh Bohara",
+            "amount": 0,
+            "payment_method": "wallet",
+            "country": "others",
+            "payment_provider": "card",
+            "status": "completed",
+            "call_duration": 1,
+            "timestamp": "2025-12-09T18:59:36.255892",
+            "description": "Call with Dinesh Bohara"
+        }
+    ],
+    "wallet_balance": {
+        "D": 1000
+    }
+}
